@@ -1,0 +1,6 @@
+google-adk
+langchain-community
+duckduckgo-search
+ddgs
+python-dotenv
+mcp
